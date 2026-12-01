@@ -1,6 +1,5 @@
 ---
 title: Streetsが2歳になりました
-draft: true
 tags:
   - nostr
 category: idea
